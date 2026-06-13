@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111;
+  background-color: #fff;
+}
+
+#header-nav {
+  background-color: #999;
+  border: 0;
+  border-radius: 0;
+}
+
+.navbar-default .navbar-brand {
+  color: #111;
+  font-size: 1.8em;
+  font-weight: 700;
+}
+
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus {
+  color: #111;
+}
+
+.navbar-default .navbar-toggle {
+  border-color: #111;
+}
+
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: #111;
+}
+
+.navbar-default .navbar-collapse {
+  border-color: #111;
+}
+
+#nav-list {
+  margin-top: 0;
+  margin-bottom: 0;
+  background-color: #f6f6f6;
+}
+
+#nav-list a {
+  color: #111;
+  border-top: 1px solid #111;
+  font-size: 1.2em;
+}
+
+h1 {
+  margin-top: 25px;
+  margin-bottom: 30px;
+  font-size: 2.4em;
+  font-weight: 700;
+}
+
+.menu-section {
+  min-height: 1000px;
+  margin-bottom: 30px;
+  padding: 15px;
+  background-color: #999;
+}
+
+.menu-section h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.6em;
+  font-weight: 700;
+}
+
+.menu-section p {
+  font-size: 1.05em;
+  line-height: 1.5;
+}
